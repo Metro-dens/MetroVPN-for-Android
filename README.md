@@ -4,19 +4,39 @@ Official release hub for **MetroVPN** (`site.metrodens.vpn`) — fast, battery-f
 
 ---
 
-## 📱 Download APK (`v1.4.5`)
+## 📱 Download APK (`v1.5.0`)
 
-Go to the **[Latest Release (v1.4.5)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.4.5)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
+Go to the **[Latest Release (v1.5.0)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.0)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
 
 | Phone Type | File to Download | Size |
 |---|---|---|
-| **Most Android Phones (2018–2026) — Recommended** | `app-arm64-v8a-release.apk` | ~15.8 MB |
-| **Older / Budget 32-bit Android Phones** | `app-armeabi-v7a-release.apk` | ~16.4 MB |
-| **Not sure which phone you have?** | `app-universal-release.apk` | ~27.6 MB |
+| **Most Android Phones (2018–2026) — Recommended** | `app-arm64-v8a-release.apk` | ~16.0 MB |
+| **Older / Budget 32-bit Android Phones** | `app-armeabi-v7a-release.apk` | ~16.6 MB |
+| **Not sure which phone you have?** | `app-universal-release.apk` | ~27.8 MB |
 
 ---
 
-## ✨ What's New in `v1.4.5`
+## ✨ What's New in `v1.5.0`
+
+- **QR Code Scanner Fix + Branded App Icon in QR Codes:**
+  - Fixed false `"Camera In Use"` blocks on multi-camera phones (now tracks only the primary back camera), upgraded live CameraX analysis resolution to `1280×720` with continuous center autofocus and a **Flashlight/Torch** toggle, and added multi-pass ZXing decoding (`HybridBinarizer` → `GlobalHistogramBinarizer` → inverted dark-mode pass + center-crop retry) for reliable live & gallery scanning.
+  - Embedded the **MetroVPN app icon** centered inside generated QR codes using High (`H` — 30%) error correction so shared QR codes look sharp and scan cleanly.
+- **No More "Clear App Data" — Auto-Recovery & Self-Healing Storage:**
+  - Added automatic **Network Switch Auto-Reconnect** (`ConnectivityManager.NetworkCallback`) so switching between Wi-Fi and mobile data cleanly recovers the VPN tunnel instead of hanging on dead sockets.
+  - Self-heals corrupted/invalidated `AndroidKeyStore` blobs and invalid DNS/MTU settings automatically, guards OS null-intent service restarts, and adds one-tap **Reset Tunnel Settings** in **Settings → About & Diagnostics** (resets network settings & clears temp cache without deleting your saved configs).
+- **Allow Insecure TLS (Global & Per-Node) + In-App Config Editor:**
+  - Promoted **Allow Insecure TLS** into **Settings → VPN & Connection** to make self-signed or mismatched-SNI configs work immediately, plus added **Edit Node** in each server's `⋮` menu to rename nodes and tweak Address, Port, SNI, Host, Path, VCN, and per-node **Allow Insecure TLS**.
+- **6 New Flagship Features:**
+  - **Android Quick Settings Tile + Live Speed in Persistent Notification** (`↓ / ↑ / Total`, paused automatically when screen is off).
+  - **Real Tunnel Verification + Exit IP & Country Flag** clickable badge on the Home screen.
+  - **Custom Per-App Split Tunneling Picker** with search and one-tap **+ SL Telco & Banks** preset.
+  - **One-Tap "Fastest" Server Auto-Connect** in the **Servers** tab (pings nodes, sorts by latency, and connects to the lowest-latency server).
+  - **Ad & Tracker Blocker** powered by AdGuard DNS (`94.140.14.14` / `94.140.15.15`).
+  - **Cleaner, Decluttered Settings:** Removed redundant/harmful toggles (duplicate Strict VCN switch, non-interactive DNS Leak row, IPv6 dual-stack toggle, LAN bypass toggle, Auto-Update toggle, duplicate Speed Test link, and fake device fingerprint footer).
+
+---
+
+## ✨ Previously in `v1.4.5`
 
 - **One-Tap Automatic Config Switching:** Tapping another server config in the **Servers** tab while connected (or connecting) now automatically disconnects the current tunnel and reconnects to the newly selected config—no manual disconnect needed. Hardened `MetroVpnService` with clean TUN/port teardown and cancellation guards for rapid switching.
 - **Copy URL in Servers Tab:** Added a **Copy URL** action (alongside crisp Material 3 icons for every menu item) in each server node's overflow (`⋮`) menu to copy `vless://`, `vmess://`, `trojan://`, or `ss://` links directly to the clipboard, with proper VMess Base64 JSON, IPv6 bracketing, and `%20` fragment encoding on canonical rebuilds.
