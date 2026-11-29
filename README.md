@@ -4,19 +4,27 @@ Official release hub for **MetroVPN** (`site.metrodens.vpn`) — fast, battery-f
 
 ---
 
-## 📱 Download APK (`v1.5.0`)
+## 📱 Download APK (`v1.5.1`)
 
-Go to the **[Latest Release (v1.5.0)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.0)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
+Go to the **[Latest Release (v1.5.1)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.1)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
 
 | Phone Type | File to Download | Size |
 |---|---|---|
 | **Most Android Phones (2018–2026) — Recommended** | `app-arm64-v8a-release.apk` | ~16.0 MB |
 | **Older / Budget 32-bit Android Phones** | `app-armeabi-v7a-release.apk` | ~16.6 MB |
-| **Not sure which phone you have?** | `app-universal-release.apk` | ~27.8 MB |
+| **Not sure which phone you have?** | `app-universal-release.apk` | ~27.7 MB |
 
 ---
 
-## ✨ What's New in `v1.5.0`
+## ✨ What's New in `v1.5.1`
+
+- **Fixed "Show QR Code" Crash in Servers Tab:** Fixed an immutable `Bitmap` allocation bug in `QrHelper.generateQrBitmap` that threw `IllegalStateException` when drawing the centered MetroVPN app icon onto the QR code, and added resilient error handling in `ProfileQrDialog`.
+- **Fixed Thick Upper Bar on Notch / Punch-Hole Phones:** Removed duplicate top `displayCutoutPadding()` below the status-bar-padded Top App Bar (now applies display-cutout insets horizontally only for landscape) and slimmed down the top bar padding and split-button height.
+- **Unique Icons Across the Entire App:** Replaced duplicate/aliased icons with dedicated vector icons — **Speed** tab now uses a speedometer, **Tunnel Nodes** uses a server rack (distinct from the **Fastest** bolt), **Edit Node** uses a pencil, **Show QR** uses a clean QR matrix (distinct from the QR viewfinder scanner), **Allow Insecure TLS** uses an unlocked padlock, **Ad & Tracker Blocker** uses a block symbol, **DNS Resolver** uses a cloud-DNS icon, **TUN MTU** uses a packet-width icon, **Haptics** uses a vibrating phone icon, **About & Diagnostics** uses an info icon, **Reset Tunnel Settings** uses a restore icon, and the QR Scanner torch uses a flashlight icon.
+
+---
+
+## ✨ Previously in `v1.5.0`
 
 - **QR Code Scanner Fix + Branded App Icon in QR Codes:**
   - Fixed false `"Camera In Use"` blocks on multi-camera phones (now tracks only the primary back camera), upgraded live CameraX analysis resolution to `1280×720` with continuous center autofocus and a **Flashlight/Torch** toggle, and added multi-pass ZXing decoding (`HybridBinarizer` → `GlobalHistogramBinarizer` → inverted dark-mode pass + center-crop retry) for reliable live & gallery scanning.

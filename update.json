@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "1.5.0",
-  "title": "QR Fix + App Icon, Auto-Recovery, Allow Insecure & Flagship Features",
-  "message": "Fixed live camera & gallery QR scanning and embedded the MetroVPN app icon inside generated QR codes; fixed VPN getting stuck with automatic Wi-Fi/Cellular reconnect, self-healing storage & one-tap Reset Tunnel Settings; added global & per-node Allow Insecure TLS, In-App Config Editor, Ad & Tracker Blocker (AdGuard DNS), Per-App Split Tunneling picker, One-Tap Fastest Server auto-connect, Quick Settings Tile + live notification speed, and live Exit IP + Country Flag tunnel verification.",
+  "versionCode": 21,
+  "versionName": "1.5.1",
+  "title": "Show QR Crash Fix, Slim Top Bar & Unique App Icons",
+  "message": "Fixed Show QR Code crash in the Servers tab (mutable Bitmap allocation for centered MetroVPN app icon overlay), fixed the thick double-padded upper bar on notch/punch-hole phones, and replaced repeated/aliased icons across Settings, Servers, QR Scanner, and bottom navigation with crisp unique Material icons.",
   "downloadUrl": "https://github.com/Metro-dens/MetroVPN-for-Android/releases/latest/download/app-universal-release.apk",
   "mandatory": false
 }
