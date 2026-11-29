@@ -4,19 +4,34 @@ Official release hub for **MetroVPN** (`site.metrodens.vpn`) — fast, battery-f
 
 ---
 
-## 📱 Download APK (`v1.5.1`)
+## 📱 Download APK (`v1.5.2`)
 
-Go to the **[Latest Release (v1.5.1)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.1)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
+Go to the **[Latest Release (v1.5.2)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.2)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
 
 | Phone Type | File to Download | Size |
 |---|---|---|
-| **Most Android Phones (2018–2026) — Recommended** | `app-arm64-v8a-release.apk` | ~16.0 MB |
-| **Older / Budget 32-bit Android Phones** | `app-armeabi-v7a-release.apk` | ~16.6 MB |
-| **Not sure which phone you have?** | `app-universal-release.apk` | ~27.7 MB |
+| **Most Android Phones (2018–2026) — Recommended** | `app-arm64-v8a-release.apk` | ~15.9 MB |
+| **Older / Budget 32-bit Android Phones** | `app-armeabi-v7a-release.apk` | ~16.5 MB |
+| **Not sure which phone you have?** | `app-universal-release.apk` | ~27.6 MB |
 
 ---
 
-## ✨ What's New in `v1.5.1`
+## ✨ What's New in `v1.5.2`
+
+- **Fixed Allow Insecure TLS Error (Xray-core v26.11.9):** Xray-core v26.x removed `"allowInsecure": true`. MetroVPN now automatically fetches and caches the server's leaf X.509 SHA-256 certificate fingerprint over a protected TLS handshake (`TlsCertPinFetcher`) and emits `"pinnedPeerCertSha256"` (`pcs`) so self-signed and mismatched-SNI configs connect cleanly with zero errors.
+- **Exit IP, Country Flag & Ping Moved to Servers Swipe-Left:** Removed the IP/flag/ping pill from the Home screen for a cleaner layout and added it as a swipe-left panel on server cards in the **Servers** tab (with tap-to-copy IP, live ping refresh, and one-tap menu access; swipe right keeps Data Quota).
+- **Clean Flat 2D Material 3 Expressive Power Button & Shield Checkmark:** Replaced the flat grey square disconnected toggle with a pure flat 2D Material 3 Expressive 4-sided cookie + calm outer track (morphing 4 → 8 → 12 lobes) and fixed the connected shield icon with an `EvenOdd` cutout so the checkmark stays razor-sharp.
+- **Reworked Settings Tab Icons:** Rebuilt Settings icons into clean, cohesive Material 3 Rounded 24dp vectors with uniform optical weight and `EvenOdd` cutouts.
+- **Wolf-Only QR Code:** Removed the white rounded-corner square and box border around the centered wolf logo in generated QR codes — only the transparent red MetroVPN wolf emblem sits cleanly in the center.
+- **Stability & Bug Fixes:**
+  - Fixed spurious VPN auto-reconnect drops when both Wi-Fi and Mobile Data are enabled (`MetroVpnService` `NetworkCallback`).
+  - Protected saved configs from transient lock-screen/Direct-Boot `AndroidKeyStore` errors in `ProfileStorage`.
+  - Fixed `EditProfileDialog` for `gRPC` `serviceName` editing and filtered Split Tunneling `+ SL Telco & Banks` presets to installed apps only.
+  - Guarded against post-disconnect ghost notifications, added Cloudflare `204` fallback for tunnel verification, prevented stuck ping spinners, and added tap-to-focus + screenshot center-crop in the QR scanner.
+
+---
+
+## ✨ Previously in `v1.5.1`
 
 - **Fixed "Show QR Code" Crash in Servers Tab:** Fixed an immutable `Bitmap` allocation bug in `QrHelper.generateQrBitmap` that threw `IllegalStateException` when drawing the centered MetroVPN app icon onto the QR code, and added resilient error handling in `ProfileQrDialog`.
 - **Fixed Thick Upper Bar on Notch / Punch-Hole Phones:** Removed duplicate top `displayCutoutPadding()` below the status-bar-padded Top App Bar (now applies display-cutout insets horizontally only for landscape) and slimmed down the top bar padding and split-button height.

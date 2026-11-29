@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "1.5.1",
-  "title": "Show QR Crash Fix, Slim Top Bar & Unique App Icons",
-  "message": "Fixed Show QR Code crash in the Servers tab (mutable Bitmap allocation for centered MetroVPN app icon overlay), fixed the thick double-padded upper bar on notch/punch-hole phones, and replaced repeated/aliased icons across Settings, Servers, QR Scanner, and bottom navigation with crisp unique Material icons.",
+  "versionCode": 22,
+  "versionName": "1.5.2",
+  "title": "Allow Insecure TLS Fix, Swipe-Left IP Panel, Clean 2D M3 Button & Polish",
+  "message": "Fixed Allow Insecure TLS error on Xray-core v26.11.9 via automatic SHA-256 certificate pinning (pcs), moved Exit IP / Country Flag / Ping from Home to Servers swipe-left, upgraded the disconnected Home button to a clean flat 2D Material 3 4-sided cookie, fixed the connected shield checkmark, reworked Settings icons to crisp Material 3 Rounded vectors, removed the white rounded square around the wolf logo in generated QR codes, and included dual-network auto-reconnect, KeyStore safety, gRPC edit & Split Tunnel fixes.",
   "downloadUrl": "https://github.com/Metro-dens/MetroVPN-for-Android/releases/latest/download/app-universal-release.apk",
   "mandatory": false
 }
