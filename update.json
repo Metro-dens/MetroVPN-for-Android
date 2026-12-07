@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "1.5.2",
-  "title": "Allow Insecure TLS Fix, Swipe-Left IP Panel, Clean 2D M3 Button & Polish",
-  "message": "Fixed Allow Insecure TLS error on Xray-core v26.11.9 via automatic SHA-256 certificate pinning (pcs), moved Exit IP / Country Flag / Ping from Home to Servers swipe-left, upgraded the disconnected Home button to a clean flat 2D Material 3 4-sided cookie, fixed the connected shield checkmark, reworked Settings icons to crisp Material 3 Rounded vectors, removed the white rounded square around the wolf logo in generated QR codes, and included dual-network auto-reconnect, KeyStore safety, gRPC edit & Split Tunnel fixes.",
-  "downloadUrl": "https://github.com/Metro-dens/MetroVPN-for-Android/releases/latest/download/app-universal-release.apk",
+  "versionCode": 23,
+  "versionName": "1.5.3",
+  "title": "Larger QR with Red Wolf Icon, UI Alignment & Icon Polish",
+  "message": "Matched the Speed nav icon size to Home, Servers, and Settings; enlarged config QR codes to NetMod size with the red wolf app icon centered; lowered the top bar and Protected VCN status pill; fitted Xray Diagnostic Logs and QR scanner dialogs cleanly to the phone screen; and renamed release APKs to MetrodensVPN (1.5.3).",
+  "downloadUrl": "https://github.com/Metro-dens/MetroVPN-for-Android/releases/download/v1.5.3/MetrodensVPN-1.5.3.apk",
   "mandatory": false
 }
