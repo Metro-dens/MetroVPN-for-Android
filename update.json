@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "1.5.3",
-  "title": "Larger QR with Red Wolf Icon, UI Alignment & Icon Polish",
-  "message": "Matched the Speed nav icon size to Home, Servers, and Settings; enlarged config QR codes to NetMod size with the red wolf app icon centered; lowered the top bar and Protected VCN status pill; fitted Xray Diagnostic Logs and QR scanner dialogs cleanly to the phone screen; and renamed release APKs to MetrodensVPN (1.5.3).",
-  "downloadUrl": "https://github.com/Metro-dens/MetroVPN-for-Android/releases/download/v1.5.3/MetrodensVPN-1.5.3.apk",
+  "versionCode": 24,
+  "versionName": "1.5.4",
+  "title": "Xray-core v26.12.22 Upgrade & Flat Outbound Schema",
+  "message": "Upgraded embedded Xray-core (AndroidLibXrayLite) from v26.11.9 to v26.12.22; migrated VLESS, VMess, Trojan, and Shadowsocks outbound settings to Xray v26.12.22's flat settings format; and migrated legacy h2 transport configs to XHTTP stream-one.",
+  "downloadUrl": "https://github.com/Metro-dens/MetroVPN-for-Android/releases/download/v1.5.4/MetrodensVPN-1.5.4.apk",
   "mandatory": false
 }
