@@ -4,19 +4,31 @@ Official release hub for **MetroVPN** (`site.metrodens.vpn`) — fast, battery-f
 
 ---
 
-## 📱 Download APK (`v1.5.2`)
+## 📱 Download APK (`v1.5.4`)
 
-Go to the **[Latest Release (v1.5.2)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.2)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
+Go to the **[Latest Release (v1.5.4)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.4)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
 
 | Phone Type | File to Download | Size |
 |---|---|---|
-| **Most Android Phones (2018–2026) — Recommended** | `app-arm64-v8a-release.apk` | ~15.9 MB |
-| **Older / Budget 32-bit Android Phones** | `app-armeabi-v7a-release.apk` | ~16.5 MB |
-| **Not sure which phone you have?** | `app-universal-release.apk` | ~27.6 MB |
+| **Most Android Phones (2018–2026) — Recommended** | `MetrodensVPN-1.5.4-arm64-v8a.apk` | ~16 MB |
+| **Older / Budget 32-bit Android Phones** | `MetrodensVPN-1.5.4-armeabi-v7a.apk` | ~16.5 MB |
+| **Not sure which phone you have? (Universal)** | `MetrodensVPN-1.5.4.apk` | ~28 MB |
 
 ---
 
-## ✨ What's New in `v1.5.2`
+## ✨ What's New in `v1.5.4`
+
+- **Xray-core `v26.12.22` Upgrade & Flat Outbound Schema:** Upgraded embedded `AndroidLibXrayLite` from `v26.11.9` to `v26.12.22`, migrated VLESS, VMess, Trojan, and Shadowsocks outbounds to `v26.12.22`'s flat `settings` schema, and migrated legacy `h2` transport configs to `xhttp` `stream-one`.
+
+---
+
+## ✨ Previously in `v1.5.3`
+
+- **UI & Release Packaging Polish:** Resized Speed tab icon, enlarged QR preview with centered red wolf emblem, screen-fit logs and QR dialogs, and renamed release APKs to `MetrodensVPN-<version>[-<abi>].apk`.
+
+---
+
+## ✨ Previously in `v1.5.2`
 
 - **Fixed Allow Insecure TLS Error (Xray-core v26.11.9):** Xray-core v26.x removed `"allowInsecure": true`. MetroVPN now automatically fetches and caches the server's leaf X.509 SHA-256 certificate fingerprint over a protected TLS handshake (`TlsCertPinFetcher`) and emits `"pinnedPeerCertSha256"` (`pcs`) so self-signed and mismatched-SNI configs connect cleanly with zero errors.
 - **Exit IP, Country Flag & Ping Moved to Servers Swipe-Left:** Removed the IP/flag/ping pill from the Home screen for a cleaner layout and added it as a swipe-left panel on server cards in the **Servers** tab (with tap-to-copy IP, live ping refresh, and one-tap menu access; swipe right keeps Data Quota).
