@@ -4,19 +4,27 @@ Official release hub for **MetroVPN** (`site.metrodens.vpn`) — fast, battery-f
 
 ---
 
-## 📱 Download APK (`v1.5.4`)
+## 📱 Download APK (`v1.5.5`)
 
-Go to the **[Latest Release (v1.5.4)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.4)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
+Go to the **[Latest Release (v1.5.5)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.5)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
 
 | Phone Type | File to Download | Size |
 |---|---|---|
-| **Most Android Phones (2018–2026) — Recommended** | `MetrodensVPN-1.5.4-arm64-v8a.apk` | ~16 MB |
-| **Older / Budget 32-bit Android Phones** | `MetrodensVPN-1.5.4-armeabi-v7a.apk` | ~16.5 MB |
-| **Not sure which phone you have? (Universal)** | `MetrodensVPN-1.5.4.apk` | ~28 MB |
+| **Most Android Phones (2018–2026) — Recommended** | `MetrodensVPN-1.5.5-arm64-v8a.apk` | ~16 MB |
+| **Older / Budget 32-bit Android Phones** | `MetrodensVPN-1.5.5-armeabi-v7a.apk` | ~16.5 MB |
+| **Not sure which phone you have? (Universal)** | `MetrodensVPN-1.5.5.apk` | ~28 MB |
 
 ---
 
-## ✨ What's New in `v1.5.4`
+## ✨ What's New in `v1.5.5`
+
+- **Auto-Updater & Security Hardening:** Fixed ABI asset matching for universal `MetrodensVPN-<version>.apk` releases, enforced `Metro-dens/MetroVPN-for-Android` allowlist and SemVer prerelease ordering, and avoided proxy retries after signature verification failures.
+- **Full Xray-core `v26.12.22` Schema & Config Codec Fixes:** Completed `mKCP` (`finalmask.udp` `mkcp-legacy`) and `QUIC`/`H3` (`xhttp` `stream-one`) migrations, stripped private quota data when sharing QR codes, fixed VMess gRPC exports & Trojan password spaces, and pruned stale shared config cache files.
+- **UI & Diagnostics Polish:** Live profile binding in Edit/QR dialogs, storage-failure Retry banner, landscape `displayCutout` insets, scrollable Update dialog, Diagnostics Logs Copy confirmation, Hotspot copy/PAC guards, and Settings Reset confirmation.
+
+---
+
+## ✨ Previously in `v1.5.4`
 
 - **Xray-core `v26.12.22` Upgrade & Flat Outbound Schema:** Upgraded embedded `AndroidLibXrayLite` from `v26.11.9` to `v26.12.22`, migrated VLESS, VMess, Trojan, and Shadowsocks outbounds to `v26.12.22`'s flat `settings` schema, and migrated legacy `h2` transport configs to `xhttp` `stream-one`.
 

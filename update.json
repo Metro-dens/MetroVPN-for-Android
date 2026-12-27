@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "1.5.4",
-  "title": "Xray-core v26.12.22 Upgrade & Flat Outbound Schema",
-  "message": "Upgraded embedded Xray-core (AndroidLibXrayLite) from v26.11.9 to v26.12.22; migrated VLESS, VMess, Trojan, and Shadowsocks outbound settings to Xray v26.12.22's flat settings format; and migrated legacy h2 transport configs to XHTTP stream-one.",
-  "downloadUrl": "https://github.com/Metro-dens/MetroVPN-for-Android/releases/download/v1.5.4/MetrodensVPN-1.5.4.apk",
+  "versionCode": 25,
+  "versionName": "1.5.5",
+  "title": "MetroVPN v1.5.5 — Core, Updater, QR & UI Fixes",
+  "message": "Fixes universal APK auto-update matching and SemVer ordering, hardens GitHub repo allowlist and quota parsing, completes Xray-core v26.12.22 mKCP finalmask / QUIC / H3 migration, strips personal quota from shared QR codes, fixes Trojan space passwords & VMess gRPC exports, and polishes Logs, Settings, Hotspot & live profile dialogs.",
+  "downloadUrl": "https://github.com/Metro-dens/MetroVPN-for-Android/releases/download/v1.5.5/MetrodensVPN-1.5.5.apk",
   "mandatory": false
 }
