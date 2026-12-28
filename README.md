@@ -4,19 +4,28 @@ Official release hub for **MetroVPN** (`site.metrodens.vpn`) — fast, battery-f
 
 ---
 
-## 📱 Download APK (`v1.5.5`)
+## 📱 Download APK (`v1.5.6`)
 
-Go to the **[Latest Release (v1.5.5)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.5)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
+Go to the **[Latest Release (v1.5.6)](https://github.com/Metro-dens/MetroVPN-for-Android/releases/tag/v1.5.6)** and pick the APK for your Android device (**Android 6.0+ & Android TV**):
 
 | Phone Type | File to Download | Size |
 |---|---|---|
-| **Most Android Phones (2018–2026) — Recommended** | `MetrodensVPN-1.5.5-arm64-v8a.apk` | ~16 MB |
-| **Older / Budget 32-bit Android Phones** | `MetrodensVPN-1.5.5-armeabi-v7a.apk` | ~16.5 MB |
-| **Not sure which phone you have? (Universal)** | `MetrodensVPN-1.5.5.apk` | ~28 MB |
+| **Most Android Phones (2018–2026) — Recommended** | `MetrodensVPN-1.5.6-arm64-v8a.apk` | ~16 MB |
+| **Older / Budget 32-bit Android Phones** | `MetrodensVPN-1.5.6-armeabi-v7a.apk` | ~16.5 MB |
+| **Not sure which phone you have? (Universal)** | `MetrodensVPN-1.5.6.apk` | ~28 MB |
 
 ---
 
-## ✨ What's New in `v1.5.5`
+## ✨ What's New in `v1.5.6`
+
+- **Hotspot Proxy Sharing Fixed for iOS, Windows & Android TV:**
+  - Rewrote the embedded PAC auto-config server (`PacHttpServer`) to be **100% zero-DNS** (removing blocking `isInNet` DNS lookups that hung/timed out on zero-rated SIMs), removed the invalid `SOCKS5` PAC keyword rejected by Windows WinHTTP, and added `/wpad.dat`, absolute-form URI, and `/health` support.
+  - Fixed Android 13–16 hotspot broadcast reception (`RECEIVER_EXPORTED`) and background polling so Xray's SOCKS5 UDP IP automatically syncs when Mobile Hotspot turns on after VPN connects (fixing Android TV / full-tunnel UDP drops).
+  - Added LAN & `10.x` SoftAP subnet TUN exclusions on **Android 6–12** (via complement IPv4 routes) and **Android 13–16**, enabled `routeOnly: true` on `http-in` sniffing for clean `CONNECT` tunnels, and added a **Server IP Only** copy button + 4-platform Setup Guide (`iOS` | `Windows` | `TV` | `Android`).
+
+---
+
+## ✨ Previously in `v1.5.5`
 
 - **Auto-Updater & Security Hardening:** Fixed ABI asset matching for universal `MetrodensVPN-<version>.apk` releases, enforced `Metro-dens/MetroVPN-for-Android` allowlist and SemVer prerelease ordering, and avoided proxy retries after signature verification failures.
 - **Full Xray-core `v26.12.22` Schema & Config Codec Fixes:** Completed `mKCP` (`finalmask.udp` `mkcp-legacy`) and `QUIC`/`H3` (`xhttp` `stream-one`) migrations, stripped private quota data when sharing QR codes, fixed VMess gRPC exports & Trojan password spaces, and pruned stale shared config cache files.

@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "1.5.5",
-  "title": "MetroVPN v1.5.5 — Core, Updater, QR & UI Fixes",
-  "message": "Fixes universal APK auto-update matching and SemVer ordering, hardens GitHub repo allowlist and quota parsing, completes Xray-core v26.12.22 mKCP finalmask / QUIC / H3 migration, strips personal quota from shared QR codes, fixes Trojan space passwords & VMess gRPC exports, and polishes Logs, Settings, Hotspot & live profile dialogs.",
-  "downloadUrl": "https://github.com/Metro-dens/MetroVPN-for-Android/releases/download/v1.5.5/MetrodensVPN-1.5.5.apk",
+  "versionCode": 26,
+  "versionName": "1.5.6",
+  "title": "MetroVPN v1.5.6 — Hotspot Sharing Fix for iOS, Windows & Android TV",
+  "message": "Fixes Hotspot Proxy Sharing for iOS, Windows 10/11, and Android TV: zero-DNS PAC auto-config (eliminating isInNet timeouts and invalid SOCKS5 token), /wpad.dat & absolute-URI support, live Hotspot broadcast + SOCKS5 UDP IP auto-sync, Android 6-12 + 10.x SoftAP TUN route exclusions, routeOnly HTTP CONNECT sniffing, and Server IP copy + 4-device setup guide.",
+  "downloadUrl": "https://github.com/Metro-dens/MetroVPN-for-Android/releases/download/v1.5.6/MetrodensVPN-1.5.6.apk",
   "mandatory": false
 }
